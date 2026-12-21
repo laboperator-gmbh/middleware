@@ -6158,7 +6158,7 @@ __metadata:
     middleware-development: laboperator-gmbh/middleware-development
     morgan: "npm:^1.12.1"
     prettier: "npm:^3.10.3"
-    snakecase-keys: "npm:^9.0.2"
+    snakecase-keys: "npm:^9.0.3"
     swagger-client: "npm:^3.18.5"
     typescript: "npm:^5.9.3"
     winston: "npm:^3.19.0"
@@ -7783,14 +7783,14 @@ middleware-development@laboperator-gmbh/middleware-development:
   languageName: node
   linkType: hard
 
-"snakecase-keys@npm:^9.0.2":
-  version: 9.0.2
-  resolution: "snakecase-keys@npm:9.0.2"
+"snakecase-keys@npm:^9.0.3":
+  version: 9.0.3
+  resolution: "snakecase-keys@npm:9.0.3"
   dependencies:
     change-case: "npm:^5.4.4"
     map-obj: "npm:^5.0.2"
-    type-fest: "npm:^4.15.0"
-  checksum: 10c0/1e2ea95d8d005501eca0f36e4da7e7fdce699a4a5f4af9561a9506c645b78071c28602957a09b0e44cd7d0532da6700f70a6eaf3c5edf851b3ee4b2443fba145
+    type-fest: "npm:^5.0.0"
+  checksum: 10c0/261fc08da7202dbe27ed3453155be0ece5d37868062e2aadcafeca344d2d35295d791349ec1f7a8c9d1bee938a7b34965d4b37a99bde5f7318f7ad3bfa54f353
   languageName: node
   linkType: hard
 
@@ -8353,10 +8353,12 @@ middleware-development@laboperator-gmbh/middleware-development:
   languageName: node
   linkType: hard
 
-"type-fest@npm:^4.15.0":
-  version: 4.41.0
-  resolution: "type-fest@npm:4.41.0"
-  checksum: 10c0/f5ca697797ed5e88d33ac8f1fec21921839871f808dc59345c9cf67345bfb958ce41bd821165dbf3ae591cedec2bf6fe8882098dfdd8dc54320b859711a2c1e4
+"type-fest@npm:^5.0.0":
+  version: 5.10.0
+  resolution: "type-fest@npm:5.10.0"
+  dependencies:
+    tagged-tag: "npm:^1.0.0"
+  checksum: 10c0/313c5d0e37a3f1cc82e942f3228f897623c8b54a63a8a95532d0c2c21ab200793caa70bd8904a83fd713eb28d87ba32468b09b345ef6efa25cecb345b467226f
   languageName: node
   linkType: hard
 
